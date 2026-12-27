@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "local": {
+      "transport": "stdio",
+      "command": "python",
+      "args": ["-m", "src.mcp_local.server"],
+      "enabled": true,
+      "description": "Local Research MCP Server for arXiv search, statistics, caching, notes, and adaptive PDF extraction."
+    }
+  }
+}
